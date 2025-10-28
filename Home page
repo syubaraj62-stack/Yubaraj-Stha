@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help for Students | Online Learning Notes</title>
+    <!-- Load Tailwind CSS from CDN for instant styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import (Inter is modern and highly legible) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* Light grey background */
+        }
+        /* Style for the main content cards */
+        .content-card {
+            transition: all 0.3s ease;
+        }
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-indigo-600 shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <!-- Logo/Branding -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-white text-2xl font-bold tracking-wider">
+                        Help for Students
+                    </span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#home" class="text-white hover:bg-indigo-700 px-3 py-2 rounded-md text-sm font-medium flex items-center">Home</a>
+                    <a href="class11_notes.html" class="text-white hover:bg-indigo-700 px-3 py-2 rounded-md text-sm font-medium flex items-center">Class 11 Notes</a>
+                    <a href="class12_notes.html" class="text-white hover:bg-indigo-700 px-3 py-2 rounded-md text-sm font-medium flex items-center">Class 12 Notes</a>
+                    <a href="bbs_notes.html" class="text-white hover:bg-indigo-700 px-3 py-2 rounded-md text-sm font-medium flex items-center">BBS Notes</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center sm:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-indigo-200 hover:text-white hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+                        <!-- Hamburger Icon -->
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <!-- Close Icon -->
+                        <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (initially hidden) -->
+        <div class="sm:hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-indigo-700">Home</a>
+                <a href="class11_notes.html" class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-indigo-700">Class 11 Notes</a>
+                <a href="class12_notes.html" class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-indigo-700">Class 12 Notes</a>
+                <a href="bbs_notes.html" class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-indigo-700">BBS Notes</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="bg-white py-16 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold text-gray-900 sm:text-5xl lg:text-6xl mb-4">
+                Your Online Learning Hub
+            </h1>
+            <p class="text-xl text-gray-500 mb-8 max-w-3xl mx-auto">
+                Access high-quality, up-to-date notes for Class 11, Class 12, and BBS. Start your learning journey today!
+            </p>
+            <a href="#content-section" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-xl shadow-sm text-white bg-green-500 hover:bg-green-600 transition duration-150 ease-in-out">
+                Explore Notes Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main id="content-section" class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-800 mb-10 text-center">Select Your Class Level</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Class 11 Card -->
+            <section id="class11" class="content-card bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                <div class="flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.498 10 5 9 5c-3.465 0-6.335 4.545-8.567 8.019A10.875 10.875 0 0012 21a10.875 10.875 0 008.567-4.981C21.335 9.545 18.465 5 15 5c-1.168 0-2.0 0.498-3 1.253z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-semibold text-gray-900 mb-2">Class 11 Notes</h3>
+                <p class="text-gray-600 mb-4">
+                    Comprehensive study material covering all major subjects for 11th grade. Perfect for exam preparation and conceptual clarity.
+                </p>
+                <!-- UPDATED LINK -->
+                <a href="class11_notes.html" class="block w-full text-center bg-blue-500 hover:bg-blue-600 text-white font-medium py-2 px-4 rounded-xl transition duration-150">
+                    View Class 11
+                </a>
+            </section>
+
+            <!-- Class 12 Card -->
+            <section id="class12" class="content-card bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                <div class="flex items-center justify-center h-12 w-12 rounded-full bg-red-100 text-red-600 mb-4">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243m12 0a1.999 1.999 0 10-2.828-2.828l-1.414 1.414L10 16.657m7.657-4.243a1.999 1.999 0 10-2.828-2.828l-1.414 1.414L10 12.414"></path></svg>
+                </div>
+                <h3 class="text-2xl font-semibold text-gray-900 mb-2">Class 12 Notes</h3>
+                <p class="text-gray-600 mb-4">
+                    Essential resources to master the final year of schooling. Detailed solutions and key summaries for high scores.
+                </p>
+                <!-- UPDATED LINK -->
+                <a href="class12_notes.html" class="block w-full text-center bg-red-500 hover:bg-red-600 text-white font-medium py-2 px-4 rounded-xl transition duration-150">
+                    View Class 12
+                </a>
+            </section>
+
+            <!-- BBS Card -->
+            <section id="bbs" class="content-card bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                <div class="flex items-center justify-center h-12 w-12 rounded-full bg-green-100 text-green-600 mb-4">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-semibold text-gray-900 mb-2">BBS Notes (Undergrad)</h3>
+                <p class="text-gray-600 mb-4">
+                    In-depth notes for Bachelor of Business Studies students. Covering core subjects like Accounting, Finance, and Management.
+                </p>
+                <!-- UPDATED LINK -->
+                <a href="bbs_notes.html" class="block w-full text-center bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-4 rounded-xl transition duration-150">
+                    View BBS
+                </a>
+            </section>
+        </div>
+
+        <!-- Call to Action Banner -->
+        <div class="mt-16 bg-indigo-500 p-8 rounded-2xl text-center shadow-xl">
+            <h3 class="text-3xl font-bold text-white mb-2">Want to Contribute Notes?</h3>
+            <p class="text-indigo-100 mb-6">
+                Help us grow! Share your knowledge and make a difference in a student's life.
+            </p>
+            <button onclick="showMessage('Thank you for offering to contribute! We need to build a contact form next.')" class="bg-white text-indigo-600 font-bold py-3 px-8 rounded-xl hover:bg-indigo-100 transition duration-150">
+                Contact Us
+            </button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm">
+            <p>&copy; 2025 Help for Students. All rights reserved.</p>
+            <div class="mt-2 space-x-4">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <a href="#" class="hover:text-white">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Modal/Message Box (Replaces alert() for better user experience) -->
+    <div id="message-box" class="fixed inset-0 bg-gray-600 bg-opacity-75 hidden items-center justify-center z-50">
+        <div class="bg-white p-6 rounded-xl shadow-2xl max-w-sm w-full text-center">
+            <p id="message-text" class="text-lg font-medium text-gray-700 mb-4"></p>
+            <button onclick="hideMessage()" class="bg-indigo-600 text-white py-2 px-4 rounded-xl hover:bg-indigo-700 transition duration-150">
+                Got It
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript for Mobile Menu and Message Box -->
+    <script>
+        // === Mobile Menu Toggling ===
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const isExpanded = this.getAttribute('aria-expanded') === 'true' || false;
+            this.setAttribute('aria-expanded', !isExpanded);
+            mobileMenu.classList.toggle('hidden');
+
+            // Optional: Scroll to the top when menu opens for better focus
+            if (!isExpanded) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+                document.getElementById('mobile-menu-button').setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // === Custom Message Box Logic ===
+        const messageBox = document.getElementById('message-box');
+        const messageText = document.getElementById('message-text');
+
+        function showMessage(message) {
+            messageText.textContent = message;
+            messageBox.classList.remove('hidden');
+            messageBox.classList.add('flex');
+        }
+
+        function hideMessage() {
+            messageBox.classList.add('hidden');
+            messageBox.classList.remove('flex');
+        }
+    </script>
+</body>
+</html>
+
